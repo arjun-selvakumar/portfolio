@@ -2,6 +2,10 @@
 
 This is a minimal portfolio website built with HTML, CSS, and JavaScript.
 
+## Live Demo
+
+View the live site at: https://portfolio-ed1hzsn44-arjun-selvakumars-projects.vercel.app
+
 ## Deploy to Vercel
 
 1. Install the Vercel CLI if you don't have it:
